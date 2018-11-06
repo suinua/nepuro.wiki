@@ -3,9 +3,17 @@ Welcome to the nepuro wiki!
 # Path Variable  
 `"[:pathVariableName]"`
 
+To get path variable value.
+```dart
+@Call.path("pathVariableName") String foo
+```
+
 exmaple↓  
 ```dart
-
+@Path.get("/Hello/[:name]")
+hello(@Call.path("name") String name){
+  return Response("Hello $name");
+}
 ```
 
 # Path Variable With RegExp
